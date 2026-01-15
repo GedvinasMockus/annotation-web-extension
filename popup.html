@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Label Studio Projects</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            min-width: 260px;
+            padding: 10px;
+        }
+
+        input,
+        select,
+        button {
+            width: 100%;
+            padding: 6px;
+            margin: 6px 0;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        #status {
+            font-size: 12px;
+            color: gray;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Label Studio Settings</h3>
+
+    <label>Base URL:</label>
+    <input id="baseUrl" type="text" placeholder="http://localhost:8080" />
+
+    <label>API Token:</label>
+    <input id="apiToken" type="password" placeholder="Paste your API token" />
+
+    <button id="saveSettingsBtn">Save Settings</button>
+
+    <hr />
+
+    <h3>Projects</h3>
+    <select id="projectSelect">
+        <option>Enter settings first</option>
+    </select>
+
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

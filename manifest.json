@@ -1,0 +1,35 @@
+{
+	"name": "Tekstynu Zymeklis",
+	"description": "Irankis skirtas patogiai rinkti duomenis tekstynams ir juos anotuoti",
+	"version": "1.0",
+	"manifest_version": 3,
+	"permissions": [
+		"contextMenus",
+		"scripting",
+		"activeTab",
+		"storage"
+	],
+	"background": {
+		"service_worker": "background.js"
+	},
+	"host_permissions": [
+		"<all_urls>"
+	],
+	"content_scripts": [
+		{
+			"matches": [
+				"<all_urls>"
+			],
+			"js": [
+				"content.js"
+			],
+			"css": [
+				"style.css"
+			]
+		}
+	],
+	"action": {
+		"default_popup": "popup.html",
+		"default_title": "Label Studio Projects"
+	}
+}
